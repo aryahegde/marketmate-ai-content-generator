@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+
+# Pipenv
+Pipfile.lock
+
+# dotenv
+.env
+
+# Streamlit
+.streamlit/
+
+# Mac
+.DS_Store
